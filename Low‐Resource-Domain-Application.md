@@ -21,3 +21,18 @@ python3 -m arelight.run.infer  \
     -o "output" \
     --from-files "<PATH-TO-TEXT-FILE>"
 ```
+
+**Sentiment Analysis Pipeline:**
+ARElight core is powered by [AREkit](https://github.com/nicolay-r/AREkit) framework,
+responsible for raw text sampling.
+To annotate objects in text, we use `BERT`-based models trained on
+`OntoNotes5` (powered by [DeepPavlov](https://github.com/deeppavlovteam/DeepPavlov))
+For relations annotation, we support 
+[OpenNRE](https://github.com/thunlp/OpenNRE)
+`BERT` models.
+The default inference is pretrained BERT with transfer learning based on 
+[RuSentRel](https://github.com/nicolay-r/RuSentRel)
+and 
+[RuAttitudes](https://github.com/nicolay-r/RuAttitudes)
+collections, that were sampled and translated into English via 
+[arekit-ss](https://github.com/nicolay-r/arekit-ss).
