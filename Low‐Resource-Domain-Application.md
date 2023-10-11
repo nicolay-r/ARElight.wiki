@@ -18,7 +18,6 @@ python3 -m arelight.run.infer  \
     --bert-torch-checkpoint "ra4-rsr1_DeepPavlov-rubert-base-cased_cls.pth.tar" \
     --backend "d3js_graphs" \
     --d3js-host 8000 \
-    --docs-limit 500 \
     -o "output" \
     --from-files "<PATH-TO-TEXT-FILE>"
 ```
