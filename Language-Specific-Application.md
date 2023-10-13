@@ -39,7 +39,7 @@ collections, that were sampled and translated into English via
 
 
 ## Any Other Langauges
-It is possible to utilize `google-trans` API wrapper to launch inference from **any language** by transfering the knowledge towards the specific model in a following way and additional tranlation flags:
+It is possible to utilize `google-trans` API wrapper to launch inference from **any language** by transfering the knowledge towards the specific model in a following way and additional translation flags:
 ```bash
 python3 -m arelight.run.infer  \
     ... # LIST OF PARAMETERS FROM YOUR PAST SCRIPT
