@@ -43,6 +43,7 @@ It is possible to utilize `google-trans` API wrapper to launch inference from **
 ```bash
 python3 -m arelight.run.infer  \
     ... # LIST OF PARAMETERS FROM YOUR PAST SCRIPT
+    --translate-framework "googletrans" \
     --translate-entity en:ru \
     --translate-text en:ru
 ```
