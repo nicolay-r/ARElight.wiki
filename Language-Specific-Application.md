@@ -38,7 +38,7 @@ collections, that were sampled and translated into English via
 [arekit-ss](https://github.com/nicolay-r/arekit-ss).
 
 
-## Any Other Langauges
+## Any Other Languages
 It is possible to utilize `google-trans` API wrapper to launch inference from **any language** by transfering the knowledge towards the specific model in a following way and additional translation flags:
 ```bash
 python3 -m arelight.run.infer  \
