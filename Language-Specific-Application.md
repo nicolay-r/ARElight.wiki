@@ -47,3 +47,4 @@ python3 -m arelight.run.infer  \
     --translate-entity "en:ru" \
     --translate-text "en:ru"
 ```
+> **NOTE:** We separate translation of words in text and entities (the reason is to support different language for entities).
