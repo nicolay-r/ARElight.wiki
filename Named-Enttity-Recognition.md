@@ -14,6 +14,9 @@ Example of the parameters for `infer` script:
 ```
 
 # :hugs: Transformers
+
+List of the [supported models](https://huggingface.co/models?library=transformers&other=named-entity-recognition&sort=downloads).
+
 Example of the parameters for `infer` script:
 ```bash
 --ner-framework="transformers" \
