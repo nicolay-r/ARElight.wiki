@@ -1,8 +1,8 @@
+![](https://img.shields.io/badge/ARElight-0.24.0-purple.svg)
+
 The following frameworks supported for performing NER in text:
 
 # DeepPavlov
-
-![](https://img.shields.io/badge/ARElight-0.24.0-purple.svg)
 
 List of the [supported models](https://docs.deeppavlov.ai/en/master/features/models/NER.html#6.-Models-list).
 
