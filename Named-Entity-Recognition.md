@@ -4,7 +4,8 @@ The following frameworks supported for performing NER in text:
 
 # DeepPavlov
 
-List of the [supported models](https://docs.deeppavlov.ai/en/master/features/models/NER.html#6.-Models-list).
+* List of the [supported models](https://docs.deeppavlov.ai/en/master/features/models/NER.html#6.-Models-list).
+* Limitation: `Batch Size = 1`
 
 Example of the parameters for `infer` script:
 ```bash
@@ -15,7 +16,8 @@ Example of the parameters for `infer` script:
 
 # :hugs: Transformers
 
-List of the [supported models](https://huggingface.co/models?library=transformers&other=named-entity-recognition&sort=downloads).
+* List of the [supported models](https://huggingface.co/models?library=transformers&other=named-entity-recognition&sort=downloads).
+* Limitation: `Batch Size = 1` due to the specifics of the AREkit API (see https://github.com/nicolay-r/AREkit/issues/535) 
 
 Example of the parameters for `infer` script:
 ```bash
