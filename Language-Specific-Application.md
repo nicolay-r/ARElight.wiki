@@ -14,6 +14,7 @@ python3 -m arelight.run.infer  \
     --tokens-per-context 128 \
     --bert-framework "opennre" \
     --batch-size 10 \
+    --stemmer "mystem" \
     --pretrained-bert "DeepPavlov/rubert-base-cased" \
     --bert-torch-checkpoint "ra4-rsr1_DeepPavlov-rubert-base-cased_cls.pth.tar" \
     --backend "d3js_graphs" \
