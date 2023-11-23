@@ -18,7 +18,6 @@ python3 -m arelight.run.infer  \
     --pretrained-bert "DeepPavlov/rubert-base-cased" \
     --bert-torch-checkpoint "ra4-rsr1_DeepPavlov-rubert-base-cased_cls.pth.tar" \
     --backend "d3js_graphs" \
-    --host 8000 \
     -o "output" \
     --from-files "<PATH-TO-TEXT-FILE>"
 ```
