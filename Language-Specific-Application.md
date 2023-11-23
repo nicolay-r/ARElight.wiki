@@ -9,7 +9,7 @@ python3 -m arelight.run.infer  \
     --ner-model-name "ner_ontonotes_bert_mult" \
     --ner-types "ORG|PERSON|LOC|GPE" \
     --terms-per-context 50 \
-    --sentence-parser "ru" \
+    --sentence-parser "nltk:russian" \
     --text-b-type "nli_m" \
     --tokens-per-context 128 \
     --bert-framework "opennre" \
