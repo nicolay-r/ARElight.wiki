@@ -4,6 +4,7 @@ The following frameworks supported for performing NER in text:
 
 # DeepPavlov
 
+* Source: https://github.com/nicolay-r/fast-ner
 * List of the [supported models](https://docs.deeppavlov.ai/en/master/features/models/NER.html#6.-Models-list).
 * Limitation: `Batch Size = 1`
 
