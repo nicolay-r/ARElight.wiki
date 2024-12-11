@@ -5,3 +5,4 @@ in a mass-media texts.
 # Wikit Contents
 
 ### :blue_book: [ARElight for any languages](https://github.com/nicolay-r/ARElight/wiki/Language-Specific-Application)
+### :blue_book: [Recognition of Named Entities](https://github.com/nicolay-r/ARElight/wiki/Named-Entity-Recognition)
